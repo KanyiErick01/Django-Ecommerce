@@ -13,6 +13,13 @@ urlpatterns = [
 
     path('login/',auth_views.LoginView.as_view(template_name='login.html',authentication_form=LoginForm),name='login'),
 
+    path('logout',views.logoutuser,name="logout"),
+
     path('contact',views.contact,name="contact"),
+
+    path('terms',views.terms,name="terms"),
+    
+    path('privacy',views.privacy,name="privacy"),
+    
     
 ]
